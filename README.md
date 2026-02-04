@@ -195,3 +195,4 @@ Point your domain to server IP with A records:
 **Artem Emelyanov - Data Analyst, github.com/pnby**
 
 ---
+Before using this project, check files: LICENSE_AUTOR and LICENSE.md
