@@ -28,15 +28,15 @@ app = FastAPI(version="1.0", title="NASA Exoplanet Analysis API")
 
 # Конфигурация email для ОС
 EMAIL_CONFIG = {
-    "address": "minobra52@gmail.com",
+    "address": "example@gmail.com",
     "smtp_server": "smtp.gmail.com",
     "smtp_port": 587,
-    "password": os.getenv("EMAIL_PASSWORD") or "Sigmaboy123"  # Используем пароль приложения
+    "password": os.getenv("EMAIL_PASSWORD") # EXAMPLE PASS, NOT REAL
 }
 
 # Проверяем наличие пароля при запуске
-if EMAIL_CONFIG["password"] == "Sigmaboy123":
-    print("WARNING: Email password not set. Feedback emails will not be sent.")
+if not EMAIL_CONFIG["password"]:
+    print("WARNING: EMAIL_PASSWORD is not set. Feedback emails will not be sent.")
 
 # Глобальные настройки приложения
 app_settings = {
