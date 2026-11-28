@@ -3,9 +3,6 @@
 **ExoAI** harnesses the power of artificial intelligence to improve the search for exoplanets. Developed for NASA's Space Apps Challenge in 2025, our open-source platform transforms complex astronomical data into actionable insights. Combining exploratory Jupyter Notebook, a scalable FastAPI backend and interactive visualizations, ExoAI provides a powerful and accessible toolkit for identifying and verifying planetary candidates outside our solar system.
 
 ---
-
-## Project demo website
-http://84.54.29.144:8000/ - all functions are working here! Try and send your feedback to us! (Not working yet)
 ## ExoAI — Project Demo
 
 Watch the application in action:
