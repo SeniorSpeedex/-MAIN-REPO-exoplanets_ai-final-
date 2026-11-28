@@ -6,6 +6,11 @@
 
 ## Project demo website
 http://84.54.29.144:8000/ - all functions are working here! Try and send your feedback to us! (Not working yet)
+## ExoAI — Project Demo
+
+Watch the application in action:
+
+https://github.com/user-attachments/assets/220610cc-7c22-4054-b1ac-ae51d7d0619f
 
 ---
 
