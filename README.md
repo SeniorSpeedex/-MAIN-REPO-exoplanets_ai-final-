@@ -186,7 +186,7 @@ Point your domain to server IP with A records:
 
 ### **They worked for you:**
 
-**Timur Veliev - teamlead, github.com/SeniorSpeedex**
+**Timur Veliev - technical team lead & FullStack ML Developer, github.com/SeniorSpeedex**
 
 **Dmitriy Susin - backend developer, github.com/F1ling**
 
