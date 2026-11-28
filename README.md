@@ -5,7 +5,7 @@
 ---
 
 ## Project demo website
-http://84.54.29.144:8000/ - all functions are working here! Try and send your feedback to us!
+http://84.54.29.144:8000/ - all functions are working here! Try and send your feedback to us! (Not working yet)
 
 ---
 
