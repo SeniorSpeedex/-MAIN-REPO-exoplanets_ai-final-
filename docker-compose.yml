@@ -6,8 +6,8 @@ services:
     ports:
       - "27017:27017"
     environment:
-      MONGO_INITDB_ROOT_USERNAME: admin
-      MONGO_INITDB_ROOT_PASSWORD: password123
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD}
       MONGO_INITDB_DATABASE: exoplanet_ai
     volumes:
       - mongodb_data:/data/db
@@ -23,9 +23,9 @@ services:
     ports:
       - "8000:8000"
     environment:
-      - MONGODB_URL=mongodb://admin:password123@mongodb:27017/exoplanet_ai?authSource=admin
+      - MONGODB_URL=mongodb://${MONGO_ROOT_USERNAME}:${MONGO_ROOT_PASSWORD}@mongodb:27017/exoplanet_ai?authSource=admin
       - DATABASE_NAME=exoplanet_ai
-      - EMAIL_PASSWORD=${EMAIL_PASSWORD:-Sigmaboy123}
+      - EMAIL_PASSWORD=${EMAIL_PASSWORD}
     depends_on:
       - mongodb
     volumes:
